@@ -9,6 +9,9 @@ I'm the co-founder of **[analogues](https://analogues.com)**, the AI research te
 - **AI automation** that takes repetitive work off growing teams
 - **Go-to-market systems** for startups
 
+### Open source
+- **[ai-video-editor](https://github.com/valters-harnett/ai-video-editor)**: turns a raw talking-head recording into a clean edit. Best takes only, cuts only in silence, every join checked twice, word-by-word captions.
+
 ### Find me
 - 🌐 Website: [valtersharnett.com](https://valtersharnett.com)
 - 💼 LinkedIn: [linkedin.com/in/valters-harnett](https://www.linkedin.com/in/valters-harnett)
